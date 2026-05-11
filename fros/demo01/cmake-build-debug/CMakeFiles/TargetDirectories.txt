@@ -1,0 +1,3 @@
+C:/Users/gyhy/Desktop/fros/demo01/cmake-build-debug/CMakeFiles/demo01.elf.dir
+C:/Users/gyhy/Desktop/fros/demo01/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/gyhy/Desktop/fros/demo01/cmake-build-debug/CMakeFiles/rebuild_cache.dir

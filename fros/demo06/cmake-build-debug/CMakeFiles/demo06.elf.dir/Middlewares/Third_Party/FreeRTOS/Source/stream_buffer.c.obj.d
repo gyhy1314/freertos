@@ -1,0 +1,34 @@
+CMakeFiles/demo06.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj: \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\stream_buffer.c \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/lib/gcc/arm-none-eabi/14.3.1/include/stdint.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/stdint.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/machine/_default_types.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/features.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/_newlib_version.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/_intsup.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/_stdint.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/string.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/_ansi.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/newlib.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/config.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/machine/ieeefp.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/reent.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/_ansi.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/lib/gcc/arm-none-eabi/14.3.1/include/stddef.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/cdefs.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/_types.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/machine/_types.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/lock.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/_locale.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/strings.h \
+ D:/environment/arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi/arm-none-eabi/include/sys/string.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\include/FreeRTOS.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Core\Inc/FreeRTOSConfig.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\include/projdefs.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\include/portable.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\include/deprecated_definitions.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM3/portmacro.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\include/mpu_wrappers.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\include/task.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\include/list.h \
+ C:\Users\gyhy\Desktop\fros\demo06\Middlewares\Third_Party\FreeRTOS\Source\include/stream_buffer.h
